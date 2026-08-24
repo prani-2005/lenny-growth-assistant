@@ -1,0 +1,7 @@
+.message.user{align-self:flex-end!important;grid-template-columns:minmax(260px,680px) 42px!important;width:min(80%,734px)!important;max-width:80%!important}
+.message.user>div:last-child{order:1!important;background:var(--green);color:#fff;border-radius:18px 4px 18px 18px;padding:8px 18px!important;min-width:0}
+.message.user .avatar{order:2!important;background:var(--lime);color:var(--green);width:42px;height:42px}
+.message-content ul,.message-content ol{padding-left:22px}.message-content h1,.message-content h2,.message-content h3{font-family:Georgia,serif}.message-content p:first-child{margin-top:4px}
+.source-row a{font-size:11px;color:var(--green);background:#e8eee9;padding:7px 9px;border-radius:7px;text-decoration:none;display:flex;flex-direction:column;gap:2px}.source-row a small{color:var(--muted)}
+.markdown-view{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;min-height:330px;overflow:auto;font:14px/1.7 Inter,ui-sans-serif,system-ui;white-space:normal}.markdown-view h1,.markdown-view h2,.markdown-view h3{font-family:Georgia,serif;line-height:1.2}.markdown-view code{font-family:ui-monospace,monospace}
+@media(max-width:700px){.message.user{grid-template-columns:minmax(0,1fr) 42px!important;width:90%!important;max-width:90%!important}}
